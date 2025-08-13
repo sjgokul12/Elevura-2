@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevura - Creative Digital Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#374151',
+                        secondary: '#4B5563',
+                        accent: '#1F2937',
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-slow': 'pulse 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gray-900/90 backdrop-blur-sm border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">
+                        Elevura
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link hover:text-green-400 transition-colors duration-300">Home</a>
+                    <a href="#services" class="nav-link hover:text-green-400 transition-colors duration-300">Services</a>
+                    <a href="#portfolio" class="nav-link hover:text-green-400 transition-colors duration-300">Portfolio</a>
+                    <a href="#contact" class="nav-link hover:text-green-400 transition-colors duration-300">Contact</a>
+                    <button class="bg-gradient-to-r from-green-500 to-green-600 px-6 py-2 rounded-full hover:shadow-lg hover:scale-105 transition-all duration-300">
+                        Get Started
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-gray-800 border-t border-gray-700 hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 hover:bg-gray-700 rounded-md">Home</a>
+                <a href="#services" class="block px-3 py-2 hover:bg-gray-700 rounded-md">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 hover:bg-gray-700 rounded-md">Portfolio</a>
+                <a href="#contact" class="block px-3 py-2 hover:bg-gray-700 rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10"></div>
+        <div class="absolute inset-0">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 animate-fade-in-up">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                        WE ARE <span class="bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent outline-text">CREATIVE</span>
+                        <br>
+                        <span class="text-white">DIGITAL AGENCY</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 leading-relaxed">
+                        Propelling Business Growth with Digital Marketing
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="hero-btn bg-gradient-to-r from-green-500 to-green-600 px-8 py-4 rounded-full text-lg font-semibold hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                            Let's Get Started
+                        </button>
+                        <button class="hero-btn border-2 border-green-500 px-8 py-4 rounded-full text-lg font-semibold hover:bg-green-500/10 transition-all duration-300">
+                            View Our Work
+                        </button>
+                    </div>
+                </div>
+                
+              <div class="relative animate-float">
+    <div class="hero-image-container bg-gradient-to-br from-green-700 to-green-700 rounded-3xl p-8 shadow-2xl">
+        <div class="bg-gradient-to-br from-green-700 to-green-800 rounded-2xl overflow-hidden relative">
+            <!-- Team working image -->
+            <img src="media/teamwork.jpg" 
+                 alt="Creative team working together on digital projects" 
+                 class="w-full h-96 object-cover rounded-2xl opacity-90 hover:opacity-100 transition-opacity duration-300">
+            <!-- Overlay for better text contrast if needed -->
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900/30 to-transparent rounded-2xl"></div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section> 
+
+    </section>
+
+    <!-- Scrolling Stats Section -->
+    <section class="py-8 bg-gray-800 overflow-hidden">
+        <div class="stats-scroll-container">
+            <div class="stats-scroll flex items-center space-x-16 text-white">
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">500+</span>
+                    <span class="text-gray-300">DIGITAL EXPERTS</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">10-</span>
+                    <span class="text-gray-300">YEAR TRACK RECORD</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">1,100+</span>
+                    <span class="text-gray-300">HAPPY CUSTOMERS</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">100+</span>
+                    <span class="text-gray-300">IN-HOUSE TECHNOLOGY</span>
+                </div>
+                <!-- Duplicate for seamless scrolling -->
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">500+</span>
+                    <span class="text-gray-300">DIGITAL EXPERTS</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">10+</span>
+                    <span class="text-gray-300">YEAR TRACK RECORD</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">1,100+</span>
+                    <span class="text-gray-300">HAPPY CUSTOMERS</span>
+                </div>
+                <div class="flex items-center space-x-4 whitespace-nowrap">
+                    <span class="text-2xl font-bold text-green-400">100+</span>
+                    <span class="text-gray-300">IN-HOUSE TECHNOLOGY</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">
+                        Our Services
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    We build outstanding Digital & Mobile products for startups, enterprises & brands that impact millions of users
+                </p>
+            </div>
+            
+         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 - Digital Marketing with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- Digital Marketing Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/digital marketing.jpg" 
+                             alt="Digital Marketing Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-bullhorn text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Digital Marketing</h3>
+                        <p class="text-gray-300 mb-6">
+                            Strategic digital marketing campaigns to boost your online presence and drive business growth.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 - Web Development with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- Web Development Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/Web Development.jpg" 
+                             alt="Web Development Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-globe text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Web Development</h3>
+                        <p class="text-gray-300 mb-6">
+                            Modern, responsive websites that convert visitors into customers with exceptional user experience.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 - Mobile App Development with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- Mobile App Development Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/Mobile App Development.jpg" 
+                             alt="Mobile App Development Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fab fa-android text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Mobile App Development</h3>
+                        <p class="text-gray-300 mb-6">
+                            Native and cross-platform mobile applications for iOS and Android with outstanding performance.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 - Brand Identity with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- Brand Identity Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/Brand Identity.jpg" 
+                             alt="Brand Identity Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-palette text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Brand Identity</h3>
+                        <p class="text-gray-300 mb-6">
+                            Complete brand identity design services to create memorable and impactful brand experiences.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 - SEO Optimization with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- SEO Optimization Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/SEO Optimization.jpg" 
+                             alt="SEO Optimization Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-search text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">SEO Optimization</h3>
+                        <p class="text-gray-300 mb-6">
+                            Comprehensive SEO strategies to improve your search rankings and organic traffic.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 - Social Media Marketing with Image -->
+                <div class="service-card bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500" data-tilt>
+                    <!-- Social Media Marketing Image -->
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="media/Social Media Marketing.jpg" 
+                             alt="Social Media Marketing Services" 
+                             class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-share-alt text-xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Social Media Marketing</h3>
+                        <p class="text-gray-300 mb-6">
+                            Strategic social media campaigns to engage your audience and build brand awareness.
+                        </p>
+                        <a href="#" class="text-green-400 hover:text-green-300 transition-colors duration-300 font-semibold">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-bold">
+                        Why Choose
+                        <span class="bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">
+                            Elevura?
+                        </span>
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="feature-item flex items-start space-x-4 p-6 rounded-xl hover:bg-gray-800/50 transition-all duration-300">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-cogs text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Tailored Solutions</h3>
+                                <p class="text-gray-300">Our software development expertise customizes solutions for businesses based on their specific needs.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item flex items-start space-x-4 p-6 rounded-xl hover:bg-gray-800/50 transition-all duration-300">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-rocket text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Cutting-Edge Services</h3>
+                                <p class="text-gray-300">We offer a comprehensive range of services to help you leverage the full potential of digital technology.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item flex items-start space-x-4 p-6 rounded-xl hover:bg-gray-800/50 transition-all duration-300">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-chart-line text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Unique Approach</h3>
+                                <p class="text-gray-300">Our solutions are highly adaptable to suit any business while enhancing their durability and reliability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="features-graphic bg-gradient-to-br from-gray-800 to-gray-900 rounded-3xl p-8 shadow-2xl" data-tilt>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-gradient-to-br from-green-500/20 to-green-600/20 rounded-2xl p-6 text-center">
+                                <i class="fas fa-bullhorn text-3xl text-green-400 mb-4"></i>
+                                <div class="text-sm font-semibold">Digital Marketing</div>
+                            </div>
+                            <div class="bg-gradient-to-br from-green-600/20 to-emerald-600/20 rounded-2xl p-6 text-center">
+                                <i class="fas fa-mobile-alt text-3xl text-green-500 mb-4"></i>
+                                <div class="text-sm font-semibold">Mobile Apps</div>
+                            </div>
+                            <div class="bg-gradient-to-br from-emerald-500/20 to-green-500/20 rounded-2xl p-6 text-center">
+                                <i class="fas fa-palette text-3xl text-emerald-400 mb-4"></i>
+                                <div class="text-sm font-semibold">Brand Design</div>
+                            </div>
+                            <div class="bg-gradient-to-br from-green-500/20 to-emerald-500/20 rounded-2xl p-6 text-center">
+                                <i class="fas fa-search text-3xl text-green-400 mb-4"></i>
+                                <div class="text-sm font-semibold">SEO Services</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Portfolio Section -->
+<section id="portfolio" class="py-20 bg-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Our <span class="bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">Portfolio</span>
+            </h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                Discover our latest projects and see how we've helped businesses transform digitally
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Portfolio Item 1 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/E-Commerce App.jpg" alt="E-Commerce App" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">E-Commerce App</h3>
+                        <p class="text-gray-300 text-sm mb-4">Modern shopping experience with seamless checkout</p>
+                        <button class="bg-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-secondary transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 2 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/Healthcare Platform.jpg" alt="Healthcare Platform" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Healthcare Platform</h3>
+                        <p class="text-gray-300 text-sm mb-4">Digital health management and telemedicine solution</p>
+                        <button class="bg-secondary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 3 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/Learning Management.jpg" alt="Learning Management" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Learning Management</h3>
+                        <p class="text-gray-300 text-sm mb-4">Interactive e-learning platform with progress tracking</p>
+                        <button class="bg-accent px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 4 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/Analytics Dashboard.jpg" alt="Analytics Dashboard" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Analytics Dashboard</h3>
+                        <p class="text-gray-300 text-sm mb-4">Real-time business intelligence and reporting tool</p>
+                        <button class="bg-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-secondary transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 5 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/Food Delivery App.jpg" alt="Food Delivery App" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Food Delivery App</h3>
+                        <p class="text-gray-300 text-sm mb-4">On-demand food ordering with real-time tracking</p>
+                        <button class="bg-secondary px-4 py-2 rounded-full text-sm font-semibold hover:bg-accent transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 6 -->
+            <div class="portfolio-item group relative overflow-hidden rounded-2xl bg-gray-900" data-tilt>
+                <div class="aspect-w-16 aspect-h-9">
+                    <img src="media/Ride Sharing Platform.jpg" alt="Ride Sharing Platform" class="object-cover w-full h-64 transition-transform duration-300 transform group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Ride Sharing Platform</h3>
+                        <p class="text-gray-300 text-sm mb-4">Smart transportation solution with GPS integration</p>
+                        <button class="bg-accent px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                            Let's Start Your
+                            <span class="bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">
+                                Next Project
+                            </span>
+                        </h2>
+                        <p class="text-xl text-gray-300">
+                            Ready to transform your business with innovative technology? Get in touch with our expert team today.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Phone</div>
+                                <div class="text-gray-300">+91 9677962941</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Email</div>
+                                <div class="text-gray-300">Elevura@gmail.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Address</div>
+                                <div class="text-gray-300">100 Feet Road, Gandhipuram, Coimbatore</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 shadow-2xl">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">First Name *</label>
+                                <input type="text" id="firstName" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors">
+                                <div class="error-message text-red-400 text-sm mt-1 hidden"></div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Last Name *</label>
+                                <input type="text" id="lastName" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors">
+                                <div class="error-message text-red-400 text-sm mt-1 hidden"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email *</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors">
+                            <div class="error-message text-red-400 text-sm mt-1 hidden"></div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Phone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Service Interest</label>
+                            <select id="service" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors">
+                                <option value="">Select a service</option>
+                                <option value="android">Android App Development</option>
+                                <option value="ios">iOS App Development</option>
+                                <option value="web">Web Development</option>
+                                <option value="react-native">React Native Development</option>
+                                <option value="custom">Custom Software Development</option>
+                                <option value="cloud">Cloud Solutions</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Message *</label>
+                            <textarea id="message" required rows="4" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-primary focus:outline-none transition-colors resize-none"></textarea>
+                            <div class="error-message text-red-400 text-sm mt-1 hidden"></div>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-primary to-secondary px-8 py-4 rounded-lg text-lg font-semibold hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-4">
+                        TechStudio
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        We specialize in creating innovative mobile and web applications that drive business growth and enhance user experiences.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-link bg-gray-700 hover:bg-primary w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-facebook text-white"></i>
+                        </a>
+                        <a href="#" class="social-link bg-gray-700 hover:bg-primary w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-twitter text-white"></i>
+                        </a>
+                        <a href="#" class="social-link bg-gray-700 hover:bg-primary w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-linkedin text-white"></i>
+                        </a>
+                        <a href="#" class="social-link bg-gray-700 hover:bg-primary w-10 h-10 rounded-full flex items-center justify-center transition-colors">
+                            <i class="fab fa-instagram text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-primary transition-colors">Mobile App Development</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Web Development</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">UI/UX Design</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Our Team</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-300">
+                <p>&copy; 2025 TechStudio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
